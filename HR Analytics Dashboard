@@ -1,0 +1,73 @@
+# 📊 HR Analytics Dashboard — Power BI
+
+![Dashboard Preview](NEW_DASHBOARD_HR.pdf)
+
+## 📌 Project Overview
+An interactive HR Analytics Dashboard built in Power BI to track 
+and analyze employee attrition, workforce demographics, and 
+compensation patterns across departments and job roles.
+
+---
+
+## 🎯 Objectives
+- Monitor overall attrition rate against target threshold
+- Identify high-risk departments, age groups, and salary bands
+- Analyze attrition patterns by gender, education, and tenure
+- Support HR decision-making with data-driven insights
+
+---
+
+## 📊 Key KPIs Tracked
+| Metric | Value |
+|--------|-------|
+| Total Employees | 1,470 |
+| Total Attrition | 237 |
+| Attrition Rate | 16.1% |
+| Average Age | 36.92 years |
+| Average Income | ₹6.50K |
+| Average Tenure | 7.01 years |
+
+---
+
+## 📈 Key Insights
+- ⚠️ Overall attrition rate is **16.1%**, exceeding the target threshold of <10%
+- 👥 **Age group 26–35** has the highest attrition with **116 employees**
+- 💰 Employees earning **up to ₹5K** show the highest attrition (**163 employees**) — indicating compensation is a key driver
+- 👨 **Male attrition (63.29%)** significantly exceeds female attrition (36.71%)
+- 🔬 **Life Sciences** graduates account for 38% of total attrition
+- 💼 **Sales Representatives** have the highest attrition rate by role at **39.8%**
+- 📅 Attrition peaks at **Year 1** (59 employees) — onboarding and early engagement are critical
+
+---
+
+## 🔍 Dashboard Features
+- **6 KPI Cards** — Total Employees, Attrition, Rate, Avg Age, Income, Tenure
+- **Attrition by Education Field** — Donut chart across 6 categories
+- **Attrition by Age Group** — Bar chart across 5 age bands
+- **Attrition by Job Role** — Table with count + rate per role
+- **Attrition by Salary Slab** — Bar chart across 4 salary bands
+- **Attrition by Years at Company** — Line chart showing tenure trends
+- **Attrition by Gender** — Donut chart (Male vs Female)
+- **4 Dynamic Slicers** — Department, Job Role, Education Field, Age Group
+
+---
+
+## 🛠️ Tools & Techniques Used
+- **Power BI Desktop** — Dashboard development
+- **Power Query** — Data cleaning and transformation
+- **DAX** — KPI measures, attrition rate calculations, conditional formatting
+- **Data Modeling** — Relationship building across HR tables
+
+---
+
+## 💡 Business Recommendations
+1. **Review compensation** for roles earning below ₹5K — highest attrition band
+2. **Strengthen onboarding** for Year 1 employees — 59 attritions in first year alone
+3. **Focus retention efforts** on Sales Representatives (39.8% attrition rate)
+4. **Target age group 26–35** with career development programs
+
+---
+
+## 👨‍💻 Author
+**Abhishek** — Data Analyst  
+📧 2252069@email.com  
